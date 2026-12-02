@@ -1,0 +1,3 @@
+# Changes to CI, ownership rules, and the license need an ActiveState admin.
+/.github/    @stater0ck @pablo-fb @swagile1
+/LICENSE.md  @stater0ck @pablo-fb @swagile1
