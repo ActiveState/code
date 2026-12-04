@@ -1,0 +1,3 @@
+# CI and repo automation changes need ActiveState; license changes need a project admin.
+/.github/    @ActiveState/activators
+/LICENSE.md  @ActiveState/code-recipes-admins
